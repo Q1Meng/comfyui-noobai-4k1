@@ -1,0 +1,30 @@
+# 模型权重（绝对不传）
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+
+# 临时文件与出图目录
+models/
+output/
+input/
+temp/
+*.log
+
+# 系统与 Python 缓存
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 默认忽略根目录散落图片（只保留 assets/ 里的示例图）
+*.png
+*.jpg
+*.jpeg
+*.webp
+!assets/*.png
+!assets/*.jpg
+!assets/*.webp
